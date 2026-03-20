@@ -55,7 +55,7 @@ export default function ContactPage() {
                 ) : null}
               </div>
               <div className="mt-6 rounded-xl border border-white/10 bg-white/5 p-4 text-sm text-zinc-300">
-                Tip: add your real links in `lib/portfolio.ts`.
+               https://port-blue-mu.vercel.app/
               </div>
             </Card>
           </div>
