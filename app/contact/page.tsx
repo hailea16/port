@@ -64,7 +64,7 @@ export default function ContactPage() {
             <Card>
               <div className="text-sm font-semibold text-white">Message</div>
               <p className="mt-2 text-sm text-zinc-300">
-                Write a short note. The form sends your message to the site backend.
+                Write a short note. The form sends your message to your inbox through the site backend.
               </p>
               <div className="mt-5">
                 <ContactForm />

@@ -40,7 +40,7 @@ export function ContactForm() {
       }
 
       setStatus("success");
-      setFeedback(payload.message ?? "Your message has been received.");
+      setFeedback(payload.message ?? "Your message has been sent.");
       setName("");
       setEmail("");
       setSubject("Portfolio inquiry");
@@ -121,7 +121,7 @@ export function ContactForm() {
             status === "error" ? "text-rose-300" : "text-zinc-400"
           }`}
         >
-          {feedback || "Messages are sent to the site backend and saved locally."}
+          {feedback || "Messages are sent to your inbox through the site backend."}
         </span>
       </div>
     </form>
